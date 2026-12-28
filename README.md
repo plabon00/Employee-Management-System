@@ -87,6 +87,11 @@ mvn spring-boot:run
 ```
 The server starts on **`http://localhost:8080`**.
 
+> **Interactive API Testing (Swagger UI):**
+> Once the application is running, open Swagger UI in your browser:
+> - **Swagger UI:** `http://localhost:8080/swagger-ui/index.html` (or `http://localhost:8080/swagger-ui.html`)
+> - **OpenAPI JSON:** `http://localhost:8080/v3/api-docs`
+
 ---
 
 ## Key Features & API Endpoints
@@ -103,6 +108,7 @@ The server starts on **`http://localhost:8080`**.
 | `GET` | `/api/employees/status/{status}` | Filter active employees by status (`ACTIVE` / `INACTIVE`) |
 
 ### Documentation & Testing Tools
+- **Swagger UI (Interactive Docs):** `http://localhost:8080/swagger-ui/index.html` (or `http://localhost:8080/swagger-ui.html`)
+- **OpenAPI Spec (JSON):** `http://localhost:8080/v3/api-docs`
 - **API Reference:** [API_DOCUMENTATION.md](API_DOCUMENTATION.md)
-- **Swagger UI (when app is running):** `http://localhost:8080/swagger-ui.html`
 - **Postman Collection:** Import `postman/Employee_Management_System.postman_collection.json` in Postman Desktop (**Import** button).
